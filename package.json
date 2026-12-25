@@ -1,0 +1,13 @@
+{
+  "name": "cyber-safety-for-schools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline educational web app for safer online decisions",
+  "scripts": {
+    "test": "node --test model.test.cjs controller.test.cjs",
+    "check": "node --check scenarios.js && node --check app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

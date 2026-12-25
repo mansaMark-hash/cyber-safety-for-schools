@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="description" content="Learn safer online choices through fictional school scenarios. No student data collected.">
+  <title>Cyber Safety for Schools</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scenarios.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#learning">Skip to lesson</a>
+  <header class="site-header">
+    <div class="frame topbar">
+      <a class="brand" href="#top" aria-label="Cyber Safety for Schools home">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span>CYBER SAFETY<span class="brand-sub">FOR SCHOOLS</span></span>
+      </a>
+      <span class="privacy-chip"><span aria-hidden="true">●</span> Offline • No sign-in</span>
+    </div>
+  </header>
+  <main id="top" class="frame">
+    <section class="intro" aria-labelledby="welcome">
+      <div>
+        <div class="eyebrow">DIGITAL SAFETY · PRACTICAL LEARNING</div>
+        <h1 id="welcome">Think before you tap.</h1>
+        <p>Practise safer online decisions with six fictional scenarios inspired by everyday digital life in Uganda.</p>
+      </div>
+      <div class="intro-note"><strong>Pause. Check. Tell.</strong><span>Stop when something feels wrong, verify through a trusted source, and ask for help.</span></div>
+    </section>
+    <div class="workspace">
+      <aside class="progress-panel" aria-labelledby="progress-heading">
+        <h2 id="progress-heading">Your progress</h2>
+        <p id="progress-label">0 of 6 scenarios completed</p>
+        <progress id="progress" value="0" max="6">0 of 6</progress>
+        <ol id="topic-list" class="topics"></ol>
+        <div class="aside-note"><strong>Private practice</strong><p>Progress stays in this page only. Closing or reloading the page resets it.</p></div>
+      </aside>
+
+      <section class="lesson-panel" id="learning" aria-labelledby="lesson-heading" tabindex="-1">
+        <div id="lesson-meta" class="lesson-meta"></div>
+        <h2 id="lesson-heading" tabindex="-1">Choose your next move</h2>
+        <p id="situation" class="situation"></p>
+        <div id="question-area">
+          <h3 id="question" class="question"></h3>
+          <div id="choices" class="choices" role="group" aria-labelledby="question"></div>
+        </div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite" tabindex="-1" hidden>
+          <h3 id="feedback-title"></h3>
+          <p id="feedback-text"></p>
+          <div class="safe-action">
+            <strong>Remember</strong>
+            <p id="takeaway"></p>
+          </div>
+        </div>
+        <div id="completion" class="completion" hidden>
+          <p id="result-summary"></p>
+          <h3>Take these habits with you:</h3>
+          <ul id="review-list"></ul>
+          <p class="reassurance">This is practice, not an exam. Everyone can make a safer next choice.</p>
+        </div>
+        <div class="lesson-actions">
+          <button id="restart" class="text-button" type="button">Reset practice</button>
+          <button id="continue" class="primary-button" type="button" hidden>Next scenario <span aria-hidden="true">→</span></button>
+        </div>
+        <div id="reset-confirm" class="reset-confirm" hidden>
+          <p id="reset-question">Start again? Your practice answers will be cleared from this page.</p>
+          <button id="cancel-reset" class="secondary-button" type="button">Keep practising</button>
+          <button id="confirm-reset" class="primary-button" type="button">Yes, reset</button>
+        </div>
+      </section>
+    </div>
+    <section class="toolkit" aria-labelledby="toolkit-heading">
+      <div class="eyebrow">SAFETY TOOLKIT</div>
+      <h2 id="toolkit-heading">Three habits for everyday digital life.</h2>
+      <div class="toolkit-grid">
+        <article><span class="toolkit-step">01 / PAUSE</span><h3>Take a moment</h3><p>Unexpected rewards, urgent requests and pressure to keep secrets can be warning signs.</p></article>
+        <article><span class="toolkit-step">02 / CHECK</span><h3>Verify independently</h3><p>Use a school contact, official app or website you already know. Do not share passwords or PINs.</p></article>
+        <article><span class="toolkit-step">03 / TELL</span><h3>Ask for help</h3><p>Speak with a parent, teacher, guardian or another trusted adult. You do not have to handle harm alone.</p></article>
+      </div>
+    </section>
+    <noscript><p class="noscript">JavaScript is required for the interactive scenarios. The three safety habits above remain available.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="frame">
+      <p><strong>Cyber Safety for Schools</strong> · Independent educational project.</p>
+      <p>No accounts, student records, analytics or connection to an external service. Not affiliated with UCC or any school.</p>
+    </div>
+  </footer>
+</body>
+</html>
